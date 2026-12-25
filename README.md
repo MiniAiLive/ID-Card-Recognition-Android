@@ -32,15 +32,10 @@ Try it out today!
 ## Download Basic IDSDK from [Here](https://drive.google.com/drive/folders/1TEhNg2QIfLHg-svYq2eFd04nY4cnE2_O?usp=drive_link)
 ## Download Standard SDK from [Here](https://drive.google.com/drive/folders/1ySlFkDFJgdjvIpZ3Pm8EEvYE15gYAM2Y?usp=drive_link)
 ## Download Advanced SDK from [Here](https://drive.google.com/drive/folders/1FpgnF-dNOP5iHw8cGP1MTnubJ9qQM1J1?usp=drive_link)
+## Download Advanced SDK from [Here](https://docs.google.com/document/d/1xv3KIgcD7rbzIGXpdzcn6lHKL4qweQ5F/edit?usp=drive_link&ouid=110741058972819979187&rtpof=true&sd=true)
 
 ## Request trial Key
 Feel free to contact us on [WhatsApp](https://wa.me/+19162702374)  to get a trial License.
-
-## Test Results
-<img src="https://github.com/MiniAiLive/MiniAI-IDCardRecognition/assets/153516004/9617f437-ee9b-4638-89e9-9c8ea746315c" alt="Test4" width="200" />
-<img src="https://github.com/MiniAiLive/MiniAI-IDCardRecognition/assets/153516004/4d84de83-f40f-48f8-a760-26c8513ecac9" alt="Test5" width="200" />
-<img src="https://github.com/MiniAiLive/MiniAI-IDCardRecognition/assets/153516004/d153e7c1-a764-4835-9fd1-1550d0d58ceb" alt="Test2" width="200" />
-<br></br>
 
 ## Face & IDSDK Online Demo, Resources
 <div style="display: flex; justify-content: center; align-items: center;"> 
