@@ -29,7 +29,7 @@ Try it out today!
   |         |         | <b>NFC Recognition</b> |
   |         |         |
 
-## Download Basic IDSDK from [Here](https://drive.google.com/drive/folders/1TEhNg2QIfLHg-svYq2eFd04nY4cnE2_O?usp=drive_link)
+## Download Basic IDSDK from [Here](https://drive.google.com/drive/folders/1ORxqiStCL77-EqYlcMx_TDSGLI3HnrJQ?usp=sharing)
 ## Download Standard SDK from [Here](https://drive.google.com/drive/folders/1ySlFkDFJgdjvIpZ3Pm8EEvYE15gYAM2Y?usp=drive_link)
 ## Download Advanced SDK from [Here](https://drive.google.com/drive/folders/1FpgnF-dNOP5iHw8cGP1MTnubJ9qQM1J1?usp=drive_link)
 ## Download Full Technical Document from [Here](https://docs.google.com/document/d/1xv3KIgcD7rbzIGXpdzcn6lHKL4qweQ5F/edit?usp=drive_link&ouid=110741058972819979187&rtpof=true&sd=true)
